@@ -1,7 +1,9 @@
 # LTC2983 Network Architecture 
 ## Build Requirements
 GCC 6.2.0 (Recommended)
+
 Boost 1.62 (Recommended)
+
 CMake 3.4.1 (Required)
 
 ## Classes
